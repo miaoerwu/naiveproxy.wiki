@@ -37,8 +37,7 @@
                    hide_via
                    probe_resistance
            }
-           reverse_proxy https://demo.cloudreve.org {
-                   #伪装网址
+           reverse_proxy https://demo.cloudreve.org { #伪装网址
                    header_up Host {upstream_hostport}
            }
    }
