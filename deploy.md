@@ -6,23 +6,63 @@
 
 ## 准备工作
 
-1. `unminimize`
-2. `reboot`
-3. `apt update`
-4. `apt upgrade`
-5. `reboot`
+1. ```
+    unminimize
+    ```
+
+    
+2. ```
+    reboot
+    ```
+
+    
+3. ```
+    apt update
+    ```
+
+    
+4. ```
+    apt upgrade
+    ```
+
+    
+5. ```
+    reboot
+    ```
+
+    
 
 ## 安装
 
-1. `apt install golang-go`
-2. `go install github.com/caddyserver/xcaddy/cmd/xcaddy@latest`
-3. `~/go/bin/xcaddy build --with github.com/caddyserver/forwardproxy@caddy2=github.com/klzgrad/forwardproxy@naive`
+1. ```
+    apt install golang-go
+    ```
+
+    
+2. ```
+    go install github.com/caddyserver/xcaddy/cmd/xcaddy@latest
+    ```
+
+    
+3. ```
+    ~/go/bin/xcaddy build --with github.com/caddyserver/forwardproxy@caddy2=github.com/klzgrad/forwardproxy@naive
+    ```
+
+    
 
 ## 服务端配置文件
 
-1. `touch Caddyfile`
+1. ```
+    touch Caddyfile
+    ```
 
-2. `nano Caddyfile` 
+    
+
+2. ```
+    nano Caddyfile 
+    ```
+
+    
 
 3. 填写如下内容到Caddyfile并保存
 
@@ -42,11 +82,19 @@
    }
    ```
 
-4. `./caddy fmt --overwrite`
+4. ```
+    ./caddy fmt --overwrite
+    ```
+
+    
 
 ## 前端运行caddy，验证配置并获取证书
 
-1. `./caddy run`
+1. ```
+    ./caddy run
+    ```
+
+    
 2. 当显示 `certificate obtained successfully` 表示caddy获取证书成功
 3. `ctrl + c` 停止caddy
 
@@ -56,7 +104,11 @@
 
 **操作简单，只是单纯的后台运行，不是守护进程（不会开机自启），服务器每次重启后需要手动执行**
 
-`./caddy start`
+```
+./caddy start
+```
+
+
 
 ### 方法二
 
