@@ -11,7 +11,6 @@
 3. `apt update`
 4. `apt upgrade`
 5. `reboot`
-6. `apt install vim`
 
 ## 安装
 
@@ -23,7 +22,7 @@
 
 1. `touch Caddyfile`
 
-2. `vim Caddyfile` 
+2. `nano Caddyfile` 
 
 3. 填写如下内容到Caddyfile并保存
 
