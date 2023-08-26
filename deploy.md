@@ -35,7 +35,13 @@
 ## 安装
 
 1. ```
-    apt install golang-go
+    wget https://go.dev/dl/go[version].linux-amd64.tar.gz
+    rm -rf /usr/local/go && tar -C /usr/local -xzf go[version].linux-amd64.tar.gz
+    nano /etc/profile
+    export PATH=$PATH:/usr/local/go/bin
+    source /etc/profile
+    go version
+    reboot
     ```
 
     
