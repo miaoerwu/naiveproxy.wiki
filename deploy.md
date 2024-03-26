@@ -91,7 +91,6 @@
 ## 前端运行caddy，验证配置并获取证书
 
 1. ```
-    setcap cap_net_bind_service=+ep ./caddy
     ./caddy run
     ```
     
