@@ -10,22 +10,18 @@
     unminimize
     ```
 
-    
 2. ```
     reboot
     ```
 
-    
 3. ```
     apt update
     ```
 
-    
 4. ```
     apt upgrade
     ```
 
-    
 5. ```
     reboot
     ```
@@ -44,12 +40,10 @@
     reboot
     ```
 
-    
 2. ```
     go install github.com/caddyserver/xcaddy/cmd/xcaddy@latest
     ```
 
-    
 3. ```
     ~/go/bin/xcaddy build --with github.com/caddyserver/forwardproxy@caddy2=github.com/klzgrad/forwardproxy@naive
     ```
@@ -97,9 +91,9 @@
 ## 前端运行caddy，验证配置并获取证书
 
 1. ```
+    setcap cap_net_bind_service=+ep ./caddy
     ./caddy run
     ```
-
     
 2. 当显示 `certificate obtained successfully` 表示caddy获取证书成功
 3. `ctrl + c` 停止caddy
