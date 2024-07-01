@@ -111,4 +111,5 @@
 
 ### 方法二
 
-[caddy配置守护进程（开机自启）](https://github.com/klzgrad/naiveproxy/wiki/Run-Caddy-as-a-daemon)
+[caddy配置守护进程（开机自启）](https://github.com/miaoerwu/naiveproxy/wiki/Run-Caddy-as-a-daemon)
+
